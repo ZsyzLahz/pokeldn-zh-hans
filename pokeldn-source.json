@@ -6,25 +6,25 @@
     {
       "id": "community-zh-hans",
       "name": "简体中文",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "api": "1.9",
       "description": "POKELDN 界面简体中文语言包（社区翻译，配合 AI 核对 52poke 官方译名）。",
       "author": "community",
-      "download": "https://github.com/ZsyzLahz/pokeldn-zh-hans/releases/download/v1.0.8/community-zh-hans-1.0.8.pokeplugin",
-      "sha256": "f8798c99f417547e30e96adf3a726d445b0f162197f6add15836b313cf7f582d",
-      "size": 686133,
+      "download": "https://github.com/ZsyzLahz/pokeldn-zh-hans/releases/download/v1.0.9/community-zh-hans-1.0.9.pokeplugin",
+      "sha256": "37d35ff029fdfd85f714d12b601281cef3354a952affcd382de3e60d46f421f5",
+      "size": 672769,
       "homepage": "https://github.com/ZsyzLahz/pokeldn-zh-hans"
     },
     {
       "id": "community-zh-hant",
       "name": "繁體中文",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "api": "1.9",
       "description": "POKELDN 介面正體中文語言包（社群翻譯，配合 AI 核對 52poke 官方譯名）。",
       "author": "community",
-      "download": "https://github.com/ZsyzLahz/pokeldn-zh-hans/releases/download/v1.0.8/community-zh-hant-1.0.8.pokeplugin",
-      "sha256": "f43b98c3bc615392b2232318138a3df986cdda4c2e08e968b42d3c3b990b086c",
-      "size": 688438,
+      "download": "https://github.com/ZsyzLahz/pokeldn-zh-hans/releases/download/v1.0.9/community-zh-hant-1.0.9.pokeplugin",
+      "sha256": "7b4889435607d6390d9ee9cabe8d70bde6dd62dd5ce89764c90d2ca964551ad5",
+      "size": 674887,
       "homepage": "https://github.com/ZsyzLahz/pokeldn-zh-hans"
     }
   ]
