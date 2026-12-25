@@ -28,7 +28,7 @@ Install directly from inside pokeldn — no manual copying:
    ZsyzLahz/pokeldn-zh-hans
    ```
    and press Enter (the source is read from `pokeldn-source.json` at this repo's root).
-3. Back in **Browse**, find **简体中文** (community-zh-hans 1.0.9), press **Install**, acknowledge the risk screen.
+3. Back in **Browse**, find **简体中文** (community-zh-hans 1.0.10), press **Install**, acknowledge the risk screen.
 4. Open **Settings → App language** and select **简体中文** (Simplified Chinese).
 5. Restart pokeldn as prompted.
 
@@ -38,7 +38,7 @@ The UI, mystery gifts and docs will then all be in Chinese.
 
 ### Way 2: Drop the `.pokeplugin`
 
-1. Download `community-zh-hans-1.0.9.pokeplugin` from the [Releases](https://github.com/ZsyzLahz/pokeldn-zh-hans/releases) page.
+1. Download `community-zh-hans-1.0.10.pokeplugin` from the [Releases](https://github.com/ZsyzLahz/pokeldn-zh-hans/releases) page.
 2. Open pokeldn → **Plugins**, drag the file onto **Installed**, or press **Add a plugin** and pick it; acknowledge the risk screen.
 3. Enable the language pack as in Way 1, steps 4–5.
 
@@ -59,7 +59,7 @@ The UI, mystery gifts and docs will then all be in Chinese.
 pokeldn-zh-hans/
 ├── plugin/
 │   ├── plugin.toml      # language-pack metadata (id/name/api/locale)
-│   ├── strings.toml     # UI strings, 2062 entries
+│   ├── strings.toml     # UI strings, 2129 entries
 │   ├── messages.toml    # hardcoded in-app English, 1245 entries
 │   ├── templates.toml   # templated text, 48 entries
 │   └── docs/            # built-in docs, 48 pages (all in Chinese)
@@ -83,7 +83,7 @@ pokeldn-zh-hans/
 ```toml
 id = "community-zh-hans"
 name = "简体中文"
-version = "1.0.9"
+version = "1.0.10"
 api = "1.9"
 locale = "zh-Hans"
 strings = "strings.toml"

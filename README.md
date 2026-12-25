@@ -28,7 +28,7 @@ pokeldn 的语言包通过「社区插件」机制加载，无需修改应用本
    ZsyzLahz/pokeldn-zh-hans
    ```
    并按回车（Sources 会自动读取该仓库根目录的 `pokeldn-source.json`，列出简体与繁体两个包）。
-3. 回到 **Browse** 列表，找到 **简体中文**（community-zh-hans 1.0.9）或 **繁體中文**（community-zh-hant 1.0.9），点 **Install**，确认风险提示。
+3. 回到 **Browse** 列表，找到 **简体中文**（community-zh-hans 1.0.10）或 **繁體中文**（community-zh-hant 1.0.10），点 **Install**，确认风险提示。
 4. 打开 **Settings → App language**，选择对应的 **简体中文** 或 **繁體中文**。
 5. 按提示重启 pokeldn。
 
@@ -38,7 +38,7 @@ pokeldn 的语言包通过「社区插件」机制加载，无需修改应用本
 
 ### 方式二：拖入 `.pokeplugin` 文件
 
-1. 从 [Release 页面](https://github.com/ZsyzLahz/pokeldn-zh-hans/releases) 下载 `community-zh-hans-1.0.9.pokeplugin`（简体）或 `community-zh-hant-1.0.9.pokeplugin`（繁体）。
+1. 从 [Release 页面](https://github.com/ZsyzLahz/pokeldn-zh-hans/releases) 下载 `community-zh-hans-1.0.10.pokeplugin`（简体）或 `community-zh-hant-1.0.10.pokeplugin`（繁体）。
 2. 打开 pokeldn → **Plugins**，把该文件拖到 **Installed** 区，或点 **Add a plugin** 选择它，确认风险提示。
 3. 同方式一共 4-5 步启用语言包。
 
@@ -57,13 +57,13 @@ pokeldn 的语言包通过「社区插件」机制加载，无需修改应用本
 pokeldn-zh-hans/
 ├── plugin/                 # 简体中文语言包（zh-Hans）
 │   ├── plugin.toml      # 语言包元数据（id/name/api/locale）
-│   ├── strings.toml     # 界面文案，2062 条
+│   ├── strings.toml     # 界面文案，2129 条
 │   ├── messages.toml    # 模块内写死的英文文案，1245 条
 │   ├── templates.toml   # 带变量文案模板，48 条
 │   └── docs/            # 内置文档，48 篇（全中文）
 ├── zh-hant/                # 繁體中文语言包（zh-Hant）
 │   ├── plugin.toml      # id=community-zh-hant, locale=zh-Hant
-│   ├── strings.toml     # 界面文案，2062 条（繁体）
+│   ├── strings.toml     # 界面文案，2129 条（繁体）
 │   ├── messages.toml    # 模块内写死的英文文案，1245 条（繁体）
 │   ├── templates.toml   # 带变量文案模板，48 条（繁体）
 │   └── docs/            # 内置文档，48 篇（繁体）
@@ -87,7 +87,7 @@ pokeldn-zh-hans/
 ```toml
 id = "community-zh-hans"
 name = "简体中文"
-version = "1.0.9"
+version = "1.0.10"
 api = "1.9"
 locale = "zh-Hans"
 strings = "strings.toml"
